@@ -19,7 +19,7 @@
   "main": "config.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "start": "node init && node server.js",
+    "start": "node server.js",
     "server": " nodemon server.js",
     "scan": "node scripts/antivirus-guard.mjs",
     "prepare": "node scripts/install-hooks.mjs",
